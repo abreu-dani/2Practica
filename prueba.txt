@@ -1,0 +1,20 @@
+hola abc
+
+    Archivo alfabeto.h:
+    //Metodo que confirma si una cadena forma parte de un alfabeto
+    bool AlfabetoCadenaCoincide(const Cadena&);
+
+    Archivo alfabeto.cc:
+    bool Alfabeto::AlfabetoCadenaCoincide(const Cadena& aux) {
+      for (char caracter : aux.GetCadena()) {
+        if (simbolos_.find(caracter) == simbolos_.end()) {
+          return false;
+         }
+      }
+      return true;
+    }
+
+    Archivo main.cc:
+    salida << (alfabeto.AlfabetoCadenaCoincide(cadena) ? 
+      "La cadena pertenece al alfabeto" : "La cadena no pertence al alfabeto") 
+      << std::endl;
